@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="1020" viewBox="0 0 640 1020" font-family="'DejaVu Sans Mono',Consolas,monospace" fill="#f2f3f6" xml:space="preserve">
 <rect x="0" y="0" width="640" height="1020" rx="14" fill="#0d0f14" stroke="none" stroke-width="1"/>
 <title>Jarrod Low · Singapore GP pit wall</title>
-<desc>Jaelucard’s race engineer duck and Singapore skyline. 12 NOV – 23 DEC 2026. 171 commits in public repositories. Fastest lap 19 DEC, 54 commits.</desc>
+<desc>Jaelucard’s race engineer duck and Singapore skyline. 13 NOV – 24 DEC 2026. 173 commits in public repositories. Fastest lap 19 DEC, 54 commits.</desc>
 <path fill="#ff4957" d="M32 24h9l-8 19h-9z"/>
 <path fill="#ff4957" d="M45 24h9l-8 19h-9z"/>
 <path fill="#ff4957" d="M58 24h9l-8 19h-9z"/>
@@ -282,7 +282,7 @@
 <rect x="24" y="706" width="6" height="19" rx="0" fill="#ff4957" stroke="none" stroke-width="1"/>
 <text x="42" y="722" text-anchor="start" font-size="21" font-weight="bold" fill="#ff4957" letter-spacing="1.25">GITHUB GP</text>
 <path d="M181 715 L369.86 715" stroke="#3c424e" stroke-width="1.5" stroke-dasharray="none"/>
-<text x="615" y="722" text-anchor="end" font-size="19" font-weight="normal" fill="#a9b0bd" letter-spacing="0">12 NOV – 23 DEC 2026</text>
+<text x="615" y="722" text-anchor="end" font-size="19" font-weight="normal" fill="#a9b0bd" letter-spacing="0">13 NOV – 24 DEC 2026</text>
 <!--
 Marina Bay circuit adapted from the open data by Tomislav Bacinger via Jaelucard/jaelucard.github.io.
 https://github.com/bacinger/f1-circuits/blob/8094e957b8d6aa8b9f4510c93968556cccd30e02/circuits/sg-2008.geojson
@@ -337,19 +337,19 @@ SOFTWARE.
 <text x="114" y="922" text-anchor="middle" font-size="18" font-weight="bold" fill="#f2f3f6" letter-spacing="2">MARINA BAY</text>
 <rect x="232" y="755" width="41" height="25" rx="2" fill="#46e4a6" stroke="none" stroke-width="1"/>
 <text x="252" y="774" text-anchor="middle" font-size="18" font-weight="bold" fill="#0d0f14" letter-spacing="0">S1</text>
-<text x="284" y="774" text-anchor="start" font-size="18" font-weight="normal" fill="#a9b0bd" letter-spacing="0">12 NOV – 25 NOV</text>
+<text x="284" y="774" text-anchor="start" font-size="18" font-weight="normal" fill="#a9b0bd" letter-spacing="0">13 NOV – 26 NOV</text>
 <text x="615" y="774" text-anchor="end" font-size="21" font-weight="bold" fill="#46e4a6" letter-spacing="0">42 commits</text>
 <rect x="232" y="797" width="41" height="25" rx="2" fill="#ffd159" stroke="none" stroke-width="1"/>
 <text x="252" y="816" text-anchor="middle" font-size="18" font-weight="bold" fill="#0d0f14" letter-spacing="0">S2</text>
-<text x="284" y="816" text-anchor="start" font-size="18" font-weight="normal" fill="#a9b0bd" letter-spacing="0">26 NOV – 09 DEC</text>
+<text x="284" y="816" text-anchor="start" font-size="18" font-weight="normal" fill="#a9b0bd" letter-spacing="0">27 NOV – 10 DEC</text>
 <text x="615" y="816" text-anchor="end" font-size="21" font-weight="bold" fill="#ffd159" letter-spacing="0">41 commits</text>
 <rect x="232" y="839" width="41" height="25" rx="2" fill="#cc8bff" stroke="none" stroke-width="1"/>
 <text x="252" y="858" text-anchor="middle" font-size="18" font-weight="bold" fill="#0d0f14" letter-spacing="0">S3</text>
-<text x="284" y="858" text-anchor="start" font-size="18" font-weight="normal" fill="#a9b0bd" letter-spacing="0">10 DEC – 23 DEC</text>
-<text x="615" y="858" text-anchor="end" font-size="21" font-weight="bold" fill="#cc8bff" letter-spacing="0">88 commits</text>
+<text x="284" y="858" text-anchor="start" font-size="18" font-weight="normal" fill="#a9b0bd" letter-spacing="0">11 DEC – 24 DEC</text>
+<text x="615" y="858" text-anchor="end" font-size="21" font-weight="bold" fill="#cc8bff" letter-spacing="0">90 commits</text>
 <path d="M232 883 L615 883" stroke="#3c424e" stroke-width="1.5" stroke-dasharray="none"/>
 <text x="232" y="925" text-anchor="start" font-size="21" font-weight="bold" fill="#f2f3f6" letter-spacing="0">TOTAL</text>
-<text x="615" y="925" text-anchor="end" font-size="23" font-weight="bold" fill="#f2f3f6" letter-spacing="0">171 commits</text>
+<text x="615" y="925" text-anchor="end" font-size="23" font-weight="bold" fill="#f2f3f6" letter-spacing="0">173 commits</text>
 <defs><clipPath id="screen"><rect width="640" height="1020" rx="14"/></clipPath></defs><g clip-path="url(#screen)">
 <rect x="0" y="964" width="640" height="56" rx="0" fill="#20232c" stroke="none" stroke-width="1"/>
 <rect x="0" y="964" width="209" height="56" rx="0" fill="#cc8bff" stroke="none" stroke-width="1"/>
